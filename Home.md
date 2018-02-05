@@ -25,6 +25,6 @@
 
 ![alt text](https://github.com/cmiya/DH2018-MDAnalysis-cmiya/blob/master/images/Zeta-Test-MD2_Craig_001.png "Zeta Test: Expository vs. Plot-Driven Chapters")
 
-#### _Image 6) Network Analysis: Genre_
+#### _Image 6) Network Analysis: Expository vs. Plot-Driven Chapters_
 
 ![alt text](https://github.com/cmiya/DH2018-MDAnalysis-cmiya/blob/master/images/MD-genre1.png "Network Analysis: By Genre")
